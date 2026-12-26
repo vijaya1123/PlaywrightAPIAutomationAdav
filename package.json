@@ -1,0 +1,32 @@
+{
+  "name": "playwrightapiautomationjson24dec",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "npx playwright install",
+    "test": "npx playwright test ",
+    "test:one": "npx playwright test tests --headed",
+    "test:headed": "npx playwright test --headed ",
+    "test:ui": "npx playwright test --grep @ui --headed ",
+    "test:album": "npx playwright test --grep @album",
+    "test:debug": "playwright test --grep @sanity --debug",
+    "report:generate": "allure generate allure-results --clean -o allure-results",
+    "report:open": "allure open allure-report",
+    "report": "npm run report:generate && npm run report:open",
+    "report1": "npx allure serve allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "winston": "^3.19.0"
+  }
+}
