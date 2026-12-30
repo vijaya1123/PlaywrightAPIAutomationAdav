@@ -668,3 +668,111 @@
 [function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
 [function timeStamp() { [native code] } INFO ]GET/photos
 [function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/1
+[function timeStamp() { [native code] } INFO ]GET/albums
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums?userId=1
+[function timeStamp() { [native code] } INFO ]GET /albums/999
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET /photos/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos?albumId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/5001
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET/albums
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums?userId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/999
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos?albumId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/5001
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET/albums
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums?userId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/999
+[function timeStamp() { [native code] } INFO ]GET /albums/1
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos?albumId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/5001
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET/albums
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums?userId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/999
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos?albumId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/5001
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET/albums
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums?userId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/999
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos?albumId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/5001
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET/albums
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums?userId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /albums/999
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos?albumId=1
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)
+[function timeStamp() { [native code] } INFO ]GET /photos/5001
+[function timeStamp() { [native code] } INFO ]Response status: 404 (expected:404)
+[function timeStamp() { [native code] } INFO ]GET/photos
+[function timeStamp() { [native code] } INFO ]Response status: 200 (expected:200)

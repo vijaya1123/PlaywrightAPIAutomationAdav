@@ -1,0 +1,2 @@
+[function timeStamp() { [native code] } info] GET /photos/5001
+[function timeStamp() { [native code] } info] Response status: 404 (expected:404)

@@ -1,0 +1,2 @@
+[function timeStamp() { [native code] } info] GET/photos
+[function timeStamp() { [native code] } info] Response status: 200 (expected:200)
